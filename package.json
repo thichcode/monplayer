@@ -10,7 +10,7 @@
     "build-all": "pkg server.js --output monplayer --targets node18-win-x64,node18-linux-x64,node18-macos-x64"
   },
   "dependencies": {
-    "axios": "^1.6.2",
+    "axios": "^1.16.0",
     "cors": "^2.8.5",
     "express": "^4.18.2"
   },
